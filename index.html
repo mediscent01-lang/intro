@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>메디센츠 MEDISCENT — 회사 소개</title>
+<meta name="description" content="㈜메디센츠는 지금의 상태에 어울리는 향을 만드는 회사입니다. 향수 브랜드 SHIFTI, GAT by SHIFTI · ARIRANG, MEDISCENT LAB을 소개합니다.">
+<meta property="og:title" content="메디센츠 MEDISCENT — 회사 소개">
+<meta property="og:description" content="지금의 상태에 어울리는 향을 만듭니다. SHIFTI · GAT by SHIFTI · MEDISCENT LAB">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600&family=Noto+Serif+KR:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --graphite:#11151C; --gray:#8A9099; --celadon:#A7C7B7; --celadon-deep:#5C6F66;
+  --ivory:#F2EFE7; --white:#FFFFFF; --eeg:#6EE7F2; --vision:#FF7FB1;
+  --serif:"Noto Serif KR",serif;
+  --sans:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+  --label:Montserrat,"Pretendard Variable",sans-serif;
+  --ease-out:cubic-bezier(0.23,1,0.32,1);
+  --ease-in-out:cubic-bezier(0.77,0,0.175,1);
+  --pad:clamp(20px,4vw,56px);
+  --max:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ivory);color:var(--graphite);font-family:var(--sans);font-size:17px;line-height:1.75;word-break:keep-all;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,p,dl,dd,ol,ul{margin:0;padding:0}
+ol,ul{list-style:none}
+:focus-visible{outline:2px solid var(--celadon-deep);outline-offset:4px;border-radius:2px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.en{font-family:var(--label);font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:12px;line-height:1.4}
+.skip{position:absolute;left:-999px}
+.skip:focus{left:16px;top:16px;z-index:100;background:var(--graphite);color:var(--ivory);padding:10px 14px;border-radius:4px}
+
+/* ── 상단 메뉴 ── */
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background-color .3s ease,border-color .3s ease;border-bottom:1px solid transparent}
+.nav.solid{background:rgba(242,239,231,.94);border-bottom-color:rgba(138,144,153,.35)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.nav img{height:22px;width:auto}
+.nav ul{display:flex;gap:clamp(16px,2.6vw,36px);font-size:14px}
+.nav li a{padding:8px 0;position:relative}
+.nav li a::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .25s var(--ease-out)}
+@media (hover:hover) and (pointer:fine){.nav li a:hover::after{transform:scaleX(1)}}
+@media (max-width:720px){.nav ul{display:none}}
+
+/* ── 히어로 ── */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;background:#a9bdb9}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:72% 50%;animation:heroSettle 2.6s var(--ease-out) both}
+@keyframes heroSettle{from{transform:scale(1.07)}to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(214,226,222,.86) 0%,rgba(214,226,222,.7) 30%,rgba(214,226,222,0) 56%)}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-bottom:clamp(120px,18vh,190px);padding-top:120px}
+.hero .en{color:#27332f;margin-bottom:28px}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4.3vw,62px);line-height:1.3;letter-spacing:-.02em;max-width:11.5em}
+.line{display:block;overflow:hidden}
+.line>span{display:block;transform:translateY(105%);animation:lineUp 1.1s var(--ease-out) forwards}
+.line:nth-child(2)>span{animation-delay:.09s}
+.line:nth-child(3)>span{animation-delay:.18s}
+.line:nth-child(4)>span{animation-delay:.27s}
+@keyframes lineUp{to{transform:translateY(0)}}
+.hero-sub{max-width:24em;margin-top:30px;font-size:clamp(16px,1.35vw,18px);color:#1c2622;opacity:0;animation:fadeIn 1s ease .7s forwards}
+@keyframes fadeIn{to{opacity:1}}
+.wave{position:absolute;left:0;right:0;bottom:0;height:clamp(90px,14vh,150px);z-index:2;width:100%;display:block}
+.wave-cap{position:absolute;z-index:3;right:var(--pad);bottom:18px;color:#27332f;font-size:10px;letter-spacing:.18em;opacity:0;animation:fadeIn 1s ease 3s forwards}
+@media (max-width:1100px){
+  .hero-img{object-position:78% 20%}
+  .hero::after{background:linear-gradient(180deg,rgba(226,234,231,.9) 0,rgba(226,234,231,0) 120px),linear-gradient(180deg,rgba(214,226,222,0) 18%,rgba(214,226,222,.78) 48%,rgba(214,226,222,.94) 70%)}
+}
+
+/* ── 공통 섹션 ── */
+section{padding:clamp(88px,12vw,160px) 0}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--pad);align-items:baseline;margin-bottom:clamp(40px,6vw,80px)}
+.sec-head .en{color:var(--celadon-deep)}
+.sec-head h2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,3.3vw,44px);line-height:1.36;letter-spacing:-.015em}
+@media (max-width:860px){.sec-head{grid-template-columns:1fr;gap:14px}}
+
+/* ── 회사 ── */
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--pad)}
+.about-lead{font-family:var(--serif);font-size:clamp(20px,2vw,26px);line-height:1.7;max-width:26em}
+.about-lead+p{margin-top:24px;max-width:36em;color:#2b313a}
+.facts{border-top:1px solid var(--graphite);margin-top:clamp(40px,6vw,72px)}
+.facts div{display:grid;grid-template-columns:9em 1fr;gap:16px;padding:18px 0;border-bottom:1px solid rgba(138,144,153,.5)}
+.facts dt{font-size:14px;color:var(--celadon-deep)}
+.facts dd{font-size:16px}
+.facts small{display:block;font-size:13px;color:#4a515b;margin-top:2px}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}.about-grid>.en{display:none}}
+
+/* ── 철학 ── */
+.phil{background:var(--white)}
+.phil-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:start}
+.phil-stage{position:sticky;top:96px;aspect-ratio:4/5;border-radius:8px;overflow:hidden;background:#e9e4d8}
+.phil-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.04);transition:opacity .7s ease,transform 1.4s var(--ease-out)}
+.phil-stage img.on{opacity:1;transform:scale(1)}
+.chip{position:absolute;left:20px;bottom:20px;z-index:2;background:var(--celadon);color:var(--graphite);border-radius:999px;padding:8px 14px;font-family:var(--label);font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:500}
+.steps{position:relative;padding-left:32px}
+.steps::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:rgba(138,144,153,.5)}
+.steps-bar{position:absolute;left:0;top:0;width:1px;height:100%;background:var(--graphite);transform-origin:top;transform:scaleY(0);transition:transform .6s var(--ease-out)}
+.step{min-height:68vh;display:flex;flex-direction:column;justify-content:center;opacity:.32;transition:opacity .5s ease}
+.step.on{opacity:1}
+.step .num{font-family:var(--label);font-size:12px;letter-spacing:.14em;color:var(--celadon-deep);font-feature-settings:"tnum" 1}
+.step h3{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4vw,54px);line-height:1.2;margin:10px 0 6px;letter-spacing:-.01em}
+.step .ko{font-size:15px;color:var(--celadon-deep);margin-bottom:22px}
+.step p{max-width:28em}
+@media (max-width:860px){
+  .phil-grid{grid-template-columns:1fr}
+  .phil-stage{top:68px;aspect-ratio:16/10;z-index:1}
+  .step{min-height:56vh}
+}
+
+/* ── 브랜드 3 ── */
+.brands a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr) auto;gap:var(--pad);align-items:center;padding:clamp(26px,3.6vw,46px) 0;border-top:1px solid rgba(138,144,153,.6);position:relative}
+.brands li:last-child a{border-bottom:1px solid rgba(138,144,153,.6)}
+.brands .name{font-family:var(--label);font-weight:600;font-size:clamp(26px,4.6vw,62px);letter-spacing:.02em;line-height:1.1;transition:transform .45s var(--ease-out)}
+.brands .name small{display:block;font-family:var(--sans);font-weight:400;font-size:14px;letter-spacing:0;color:var(--celadon-deep);margin-top:10px}
+.brands p{font-size:16px;max-width:26em;color:#2b313a}
+.brands .go{width:44px;height:44px;border:1px solid var(--graphite);border-radius:4px;display:grid;place-items:center;transition:background-color .2s ease,color .2s ease}
+.brands .go svg{width:16px;height:16px;transition:transform .3s var(--ease-out)}
+@media (hover:hover) and (pointer:fine){
+  .brands a:hover .name{transform:translateX(14px)}
+  .brands a:hover .go{background:var(--graphite);color:var(--ivory)}
+  .brands a:hover .go svg{transform:translateY(3px)}
+}
+@media (max-width:860px){.brands a{grid-template-columns:1fr auto}.brands p{grid-column:1/-1;grid-row:2}}
+
+/* ── 컬렉션 ── */
+.col{background:var(--white)}
+.col-grid{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(32px,6vw,96px);align-items:start}
+.grp{margin-bottom:44px}
+.grp h3{display:flex;justify-content:space-between;align-items:baseline;font-family:var(--label);font-weight:500;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--celadon-deep);padding-bottom:12px;border-bottom:1px solid var(--graphite)}
+.grp h3 span{font-family:var(--sans);letter-spacing:0;text-transform:none;font-size:13px;color:#4a515b}
+.scent{display:flex;justify-content:space-between;align-items:baseline;gap:16px;width:100%;padding:15px 0;border:0;border-bottom:1px solid rgba(138,144,153,.45);background:none;color:inherit;font:inherit;text-align:left;cursor:default;transition:padding-left .3s var(--ease-out)}
+.scent b{font-family:var(--serif);font-weight:500;font-size:clamp(20px,2.2vw,28px);line-height:1.3}
+.scent i{font-style:normal;font-size:14px;color:#4a515b;white-space:nowrap}
+.scent[data-img]{cursor:pointer}
+.scent[aria-pressed="true"]{padding-left:14px}
+.scent[aria-pressed="true"] b{color:var(--celadon-deep)}
+@media (hover:hover) and (pointer:fine){.scent[data-img]:hover{padding-left:14px}}
+.pv{position:sticky;top:96px}
+.pv-frame{position:relative;aspect-ratio:1400/993;border-radius:8px;overflow:hidden;background:#fff;border:1px solid rgba(138,144,153,.4)}
+.pv-frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .28s ease}
+.pv-frame img.on{opacity:1}
+.pv-cap{display:flex;justify-content:space-between;gap:16px;margin-top:14px;font-size:14px;color:#4a515b}
+.pv-cap span:last-child{white-space:nowrap}
+.sizes{display:flex;gap:10px;margin-top:28px}
+.sizes span{font-family:var(--label);font-size:13px;letter-spacing:.08em;border:1px solid var(--graphite);border-radius:4px;padding:8px 14px;font-feature-settings:"tnum" 1}
+.also{margin-top:clamp(56px,8vw,96px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--graphite)}
+.also div{padding:22px 20px 0 0}
+.also div+div{padding-left:20px;border-left:1px solid rgba(138,144,153,.45)}
+.also h4{margin:0 0 6px;font-family:var(--serif);font-weight:500;font-size:19px}
+.also p{font-size:14px;color:#4a515b;line-height:1.6}
+@media (max-width:860px){
+  .col-grid{grid-template-columns:1fr}
+  .pv{position:static;order:-1}
+  .also{grid-template-columns:1fr 1fr}
+  .also div{padding:20px 12px 20px 0}
+  .also div+div{border-left:0;padding-left:0}
+}
+
+/* ── GAT ── */
+.gat-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center}
+.gat-photo{border-radius:8px;overflow:hidden;aspect-ratio:3/4;position:relative}
+.gat-photo img{width:100%;height:112%;object-fit:cover}
+.note{font-size:12px;color:#4a515b;margin-top:10px}
+.gat-text h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.4vw,60px);line-height:1.24;letter-spacing:-.02em;margin:18px 0 28px}
+.gat-text p{max-width:30em}
+.gat-text p+p{margin-top:16px}
+.gat-text .en{color:var(--celadon-deep)}
+@media (max-width:860px){.gat-grid{grid-template-columns:1fr}}
+
+/* ── LAB ── */
+.lab{background:var(--graphite);color:var(--ivory)}
+.lab .sec-head .en{color:var(--celadon)}
+.lab-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.lab p{color:#d9d6ce;max-width:32em}
+.lab p+p{margin-top:16px}
+.status{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(242,239,231,.4);border-radius:4px;padding:8px 12px;font-size:13px;margin-bottom:26px}
+.status::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--celadon)}
+.sig{width:100%;height:auto;display:block}
+.sig-legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:13px;color:#d9d6ce}
+.sig-legend span{display:inline-flex;align-items:center;gap:8px}
+.sig-legend i{width:18px;height:2px;display:inline-block}
+.flow{margin-top:clamp(48px,7vw,88px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid rgba(242,239,231,.4)}
+.flow li{padding:22px 24px 0 0}
+.flow li+li{padding-left:24px;border-left:1px solid rgba(242,239,231,.2)}
+.flow .num{font-family:var(--label);font-size:12px;letter-spacing:.14em;color:var(--celadon)}
+.flow h4{margin:8px 0 6px;font-family:var(--serif);font-weight:500;font-size:21px}
+.flow p{font-size:14px;line-height:1.65}
+@media (max-width:860px){.lab-grid{grid-template-columns:1fr}.flow{grid-template-columns:1fr}.flow li{padding:20px 0}.flow li+li{border-left:0;padding-left:0;border-top:1px solid rgba(242,239,231,.2)}}
+
+/* ── 걸어온 길 ── */
+.path-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:var(--pad)}
+.tl li{display:grid;grid-template-columns:7em 1fr;gap:16px;padding:20px 0;border-bottom:1px solid rgba(138,144,153,.5)}
+.tl li:first-child{border-top:1px solid var(--graphite)}
+.tl time{font-family:var(--label);font-size:14px;letter-spacing:.06em;font-feature-settings:"tnum" 1;color:var(--celadon-deep)}
+.tl small{display:block;font-size:14px;color:#4a515b}
+.reg{margin-top:36px;display:flex;flex-wrap:wrap;gap:8px}
+.reg span{font-size:14px;border:1px solid rgba(17,21,28,.55);border-radius:4px;padding:7px 12px}
+@media (max-width:860px){.path-grid{grid-template-columns:1fr}.path-grid>.en{display:none}}
+
+/* ── 큰 사진 띠 ── */
+.band figure{margin:0;height:clamp(320px,62vh,640px);overflow:hidden;position:relative}
+.band img{width:100%;height:120%;object-fit:cover}
+@supports (animation-timeline:view()){
+  @media (prefers-reduced-motion:no-preference){
+    .band img,.gat-photo img{animation:drift linear both;animation-timeline:view();animation-range:entry 0% exit 100%}
+    @keyframes drift{from{transform:translateY(-14%)}to{transform:translateY(0)}}
+  }
+}
+
+/* ── 협업·문의 ── */
+.work{background:var(--white)}
+.work-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--graphite)}
+.work-list li{padding:26px 24px 0 0}
+.work-list li+li{padding-left:24px;border-left:1px solid rgba(138,144,153,.45)}
+.work-list h3{font-family:var(--serif);font-weight:500;font-size:22px;margin-bottom:8px}
+.work-list p{font-size:15px;color:#2b313a}
+.contact{margin-top:clamp(56px,8vw,104px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--pad);align-items:end}
+.contact .big{font-family:var(--label);font-weight:600;font-size:clamp(30px,5.4vw,72px);letter-spacing:.01em;line-height:1.1;font-feature-settings:"tnum" 1}
+.contact .big small{display:block;font-family:var(--sans);font-weight:400;font-size:14px;letter-spacing:0;color:var(--celadon-deep);margin-bottom:12px}
+.contact dl div{display:grid;grid-template-columns:5em 1fr;gap:12px;padding:12px 0;border-bottom:1px solid rgba(138,144,153,.45);font-size:15px}
+.contact dt{color:var(--celadon-deep)}
+.btn{display:inline-flex;align-items:center;margin-top:28px;background:var(--graphite);color:var(--ivory);border-radius:4px;padding:15px 22px;font-size:15px;transition:transform .15s var(--ease-out),background-color .2s ease}
+.btn:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.btn:hover{background:#2a303a}.contact dd a:hover{text-decoration:underline}}
+@media (max-width:860px){.work-list{grid-template-columns:1fr}.work-list li{padding:22px 0}.work-list li+li{border-left:0;padding-left:0;border-top:1px solid rgba(138,144,153,.45)}.contact{grid-template-columns:1fr;align-items:start}}
+
+footer{background:var(--graphite);color:#c9c6be;padding:56px 0 40px;font-size:13px;line-height:1.8}
+footer .wrap{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:flex-end}
+footer img{height:26px;width:auto;margin-bottom:18px}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .hero-img,.line>span{animation:none;transform:none}
+  .hero-sub,.wave-cap{animation:none;opacity:1}
+  .phil-stage img{transition:opacity .3s ease;transform:none}
+  .brands .name,.scent,.steps-bar{transition:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#about">본문으로 건너뛰기</a>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a href="#top" aria-label="메디센츠 처음으로"><img src="img/mediscent.png" alt="MEDISCENT"></a>
+    <nav aria-label="주요 메뉴">
+      <ul>
+        <li><a href="#about">회사</a></li>
+        <li><a href="#brands">브랜드</a></li>
+        <li><a href="#collection">컬렉션</a></li>
+        <li><a href="#lab">연구</a></li>
+        <li><a href="#contact">문의</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<!-- 히어로 -->
+<div class="hero">
+  <img class="hero-img" src="img/hero.jpg" alt="빛이 드는 바닥 위에 놓인 SHIFTI 향수 네 병: Urban Forest, Violet Hill, Sunlit Window, Secret Garden" fetchpriority="high">
+  <div class="wrap">
+    <p class="en">MEDISCENT Co., Ltd. — 회사 소개</p>
+    <h1>
+      <span class="line"><span>불안은</span></span>
+      <span class="line"><span>없앨 적이 아니라,</span></span>
+      <span class="line"><span>나를 알려 주는</span></span>
+      <span class="line"><span>신호입니다.</span></span>
+    </h1>
+    <p class="hero-sub">메디센츠는 지금의 상태에 어울리는 향을 만드는 회사입니다. 향수 브랜드 SHIFTI를 직접 만들고, 서울 인사동 쌈지길에서 손님을 만납니다.</p>
+  </div>
+  <svg class="wave" id="wave" viewBox="0 0 1200 140" preserveAspectRatio="none" aria-hidden="true">
+    <path id="wavePath" fill="none" stroke="#11151C" stroke-width="1.2" vector-effect="non-scaling-stroke" d="M0 70 L1200 70"/>
+  </svg>
+  <span class="en wave-cap" aria-hidden="true">Calm → Introspection → Balance</span>
+</div>
+
+<!-- 회사 -->
+<section id="about">
+  <div class="wrap about-grid">
+    <p class="en" style="color:var(--celadon-deep)">About · 회사</p>
+    <div>
+      <p class="about-lead">우리는 기분을 바꾸겠다고 약속하지 않습니다. 지금 내가 어떤 상태인지 알아차리는 순간을, 향으로 남기려 합니다.</p>
+      <p>㈜메디센츠는 2025년 12월 경기도 구리에서 시작한 향 제조 회사입니다. 향 기획과 제조, 브랜드와 매장을 한 팀이 맡습니다. 그래서 병에 담긴 향과 손님에게 건네는 말이 같습니다.</p>
+      <dl class="facts">
+        <div><dt>설립</dt><dd>2025년 12월</dd></div>
+        <div><dt>본사·제조</dt><dd>경기도 구리시 갈매순환로 154<small>화장품제조업 등록</small></dd></div>
+        <div><dt>매장</dt><dd>서울 인사동 쌈지길<small>해외에서 온 손님이 많습니다</small></dd></div>
+        <div><dt>브랜드</dt><dd>SHIFTI · GAT by SHIFTI · MEDISCENT LAB</dd></div>
+        <div><dt>제품</dt><dd>향수 12가지 향, 각 10 · 30 · 50ml<small>키링 퍼퓸, 사쉐, 룸스프레이</small></dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- 철학 -->
+<section class="phil" id="philosophy">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="en">Philosophy · 만드는 원칙</p>
+      <h2>향 하나를 만들 때마다 같은 세 단계를 지납니다.</h2>
+    </div>
+    <div class="phil-grid">
+      <div class="phil-stage" id="stage">
+        <img class="on" src="img/hand.jpg" alt="역광 속 손등 위에 놓인 SHIFTI Secret Garden 향수" loading="lazy">
+        <img src="img/hold.jpg" alt="손에 쥔 SHIFTI Violet Hill 향수" loading="lazy">
+        <img src="img/single.jpg" alt="흰 꽃과 천 옆에 놓인 SHIFTI Secret Garden 향수" loading="lazy">
+        <span class="chip" id="chip">Calm</span>
+      </div>
+      <div class="steps" id="steps">
+        <span class="steps-bar" id="bar" aria-hidden="true"></span>
+        <div class="step on">
+          <span class="num">01</span>
+          <h3>Calm</h3>
+          <span class="ko">멈춤</span>
+          <p>먼저 속도를 늦춥니다. 강한 첫인상보다 오래 곁에 둘 수 있는 향을 고르고, 과한 요소를 덜어냅니다.</p>
+        </div>
+        <div class="step">
+          <span class="num">02</span>
+          <h3>Introspection</h3>
+          <span class="ko">알아차림</span>
+          <p>향마다 하나의 상태를 이름으로 붙입니다. 안개 낀 서재, 볕 드는 창가처럼 누구나 떠올릴 수 있는 장면입니다. 고르는 동안 지금의 나를 한 번 돌아보게 됩니다.</p>
+        </div>
+        <div class="step">
+          <span class="num">03</span>
+          <h3>Balance</h3>
+          <span class="ko">정돈</span>
+          <p>병과 상자, 매장까지 같은 원칙으로 정리합니다. 앞면에는 이름만 두고, 알아야 할 정보는 옆면과 뒷면에 적습니다.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 브랜드 -->
+<section id="brands">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="en">Brands · 브랜드</p>
+      <h2>세 개의 이름으로 일합니다.</h2>
+    </div>
+    <ul class="brands">
+      <li><a href="#collection">
+        <span class="name">SHIFTI<small>시프트아이 — 상태에 이름을 붙인 향수</small></span>
+        <p>열두 가지 향을 메디센츠가 기획하고 직접 만듭니다.</p>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 2v12M3 9l5 5 5-5"/></svg></span>
+      </a></li>
+      <li><a href="#gat">
+        <span class="name">GAT by SHIFTI<small>갓 — ARIRANG 시그니처 라인</small></span>
+        <p>조선의 갓을 캡으로 옮긴 향수. 한국에서 가져갈 수 있는 향을 생각하며 만들었습니다.</p>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 2v12M3 9l5 5 5-5"/></svg></span>
+      </a></li>
+      <li><a href="#lab">
+        <span class="name">MEDISCENT LAB<small>메디센츠 랩 — 향 선호 연구</small></span>
+        <p>사람마다 다른 향 선호를 어떻게 읽을 수 있을지 연구합니다. 지금은 개발 단계입니다.</p>
+        <span class="go" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 2v12M3 9l5 5 5-5"/></svg></span>
+      </a></li>
+    </ul>
+  </div>
+</section>
+
+<!-- 컬렉션 -->
+<section class="col" id="collection">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="en">SHIFTI Collection · 컬렉션</p>
+      <h2>열두 가지 향, 세 가지 용량.</h2>
+    </div>
+    <div class="col-grid">
+      <div>
+        <div class="grp">
+          <h3>Nature's Breath <span>자연의 장면 4</span></h3>
+          <button class="scent" type="button" data-img="img/box-sunlit.jpg" data-cap="Sunlit Window — Green · Lemon · Muguet · Musk" aria-pressed="true"><b>Sunlit Window</b><i>선릿윈도우 · 인사동 매장에서 가장 많이 찾는 향</i></button>
+          <button class="scent" type="button" data-img="img/box-secret.jpg" data-cap="Secret Garden" aria-pressed="false"><b>Secret Garden</b><i>시크릿가든</i></button>
+          <button class="scent" type="button" data-img="img/box-violet.jpg" data-cap="Violet Hill" aria-pressed="false"><b>Violet Hill</b><i>바이올렛힐</i></button>
+          <button class="scent" type="button" data-img="img/box-urban.jpg" data-cap="Urban Forest" aria-pressed="false"><b>Urban Forest</b><i>어반포레스트</i></button>
+        </div>
+        <div class="grp">
+          <h3>State Archive <span>상태의 기록 6</span></h3>
+          <div class="scent"><b>AnnE</b><i>앤</i></div>
+          <div class="scent"><b>Foggy Study</b><i>포기스터디</i></div>
+          <div class="scent"><b>Who Am I</b><i>후엠아이</i></div>
+          <div class="scent"><b>The Great</b><i>더그레잇</i></div>
+          <div class="scent"><b>Red Tara</b><i>레드타라</i></div>
+          <div class="scent"><b>말괄량이</b><i></i></div>
+        </div>
+        <div class="grp" style="margin-bottom:0">
+          <h3>Signature <span>2</span></h3>
+          <div class="scent"><b>New Leaf</b><i>뉴리프</i></div>
+          <div class="scent"><b>Jane</b><i>제인</i></div>
+        </div>
+      </div>
+      <div class="pv">
+        <div class="pv-frame" id="pvFrame">
+          <img class="on" src="img/box-sunlit.jpg" alt="SHIFTI Sunlit Window 50ml 향수와 상자">
+        </div>
+        <div class="pv-cap"><span id="pvCap">Sunlit Window — Green · Lemon · Muguet · Musk</span><span>Eau de Perfume</span></div>
+        <div class="sizes" aria-label="용량"><span>10ml</span><span>30ml</span><span>50ml</span></div>
+      </div>
+    </div>
+    <div class="also">
+      <div><h4>키링 퍼퓸</h4><p>가방에 다는 3ml. Nature's Breath 네 가지 향.</p></div>
+      <div><h4>사쉐</h4><p>작가의 그림을 담은 네 가지 향 주머니.</p></div>
+      <div><h4>룸스프레이</h4><p>Sunlit Window를 공간용으로 옮겼습니다.</p></div>
+      <div><h4>디퓨저</h4><p>준비하고 있습니다.</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <figure><img src="img/duo.jpg" alt="물과 유리 조형 위에 놓인 SHIFTI Secret Garden과 Sunlit Window" loading="lazy"></figure>
+</div>
+
+<!-- GAT -->
+<section id="gat">
+  <div class="wrap gat-grid">
+    <div>
+      <div class="gat-photo"><img src="img/gat.jpg" alt="갓 모양 캡을 쓴 SHIFTI ARIRANG 30ml 향수, 뒤로 전통 갓이 놓여 있다" loading="lazy"></div>
+      <p class="note">연출 이미지입니다. 실제 제품과 세부가 다를 수 있습니다.</p>
+    </div>
+    <div class="gat-text">
+      <p class="en">GAT by SHIFTI · ARIRANG</p>
+      <h2>갓을 쓴 향수.</h2>
+      <p>인사동 매장을 찾는 해외에서 온 손님이 많습니다. 한국에서 가져갈 수 있는 향이 무엇일지 묻는 분이 많았습니다.</p>
+      <p>ARIRANG은 그 질문에 대한 답입니다. 조선 선비가 쓰던 갓의 형태를 캡으로 옮기고, 갓끈까지 달았습니다. 열두 가지 향과는 따로 만든 시그니처 라인입니다.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LAB -->
+<section class="lab" id="lab">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="en">MEDISCENT LAB · 연구</p>
+      <h2>사람마다 다른 향 선호를, 어떻게 읽을 수 있을까요.</h2>
+    </div>
+    <div class="lab-grid">
+      <div>
+        <span class="status">개발 단계 — 매장에서 제공하는 서비스가 아닙니다</span>
+        <p>같은 향도 사람과 날에 따라 다르게 느껴집니다. MEDISCENT LAB은 뇌파(EEG), 심박변이도(HRV), 표정, 음성 같은 신호를 참고 지표로 삼아 개인의 향 선호를 프로파일로 정리하는 방법을 연구합니다.</p>
+        <p>이 연구는 진단이나 치료를 목적으로 하지 않습니다. 향을 고르는 일을 조금 더 나답게 만드는 것이 목표입니다. 메디센츠는 2026년 기업부설 연구개발전담부서를 인정받았습니다.</p>
+      </div>
+      <div>
+        <svg class="sig" id="sig" viewBox="0 0 600 300" role="img" aria-label="네 가지 신호가 하나의 선으로 모이는 개념도">
+          <path id="s0" fill="none" stroke="#6EE7F2" stroke-width="1.4"/>
+          <path id="s1" fill="none" stroke="#FF7FB1" stroke-width="1.4"/>
+          <path id="s2" fill="none" stroke="#8A9099" stroke-width="1.4"/>
+          <path id="s3" fill="none" stroke="#F2EFE7" stroke-width="1.4" opacity=".7"/>
+          <path id="sm" fill="none" stroke="#A7C7B7" stroke-width="2"/>
+        </svg>
+        <div class="sig-legend">
+          <span><i style="background:#6EE7F2"></i>뇌파 EEG</span>
+          <span><i style="background:#FF7FB1"></i>표정</span>
+          <span><i style="background:#8A9099"></i>심박변이도 HRV</span>
+          <span><i style="background:#F2EFE7"></i>음성</span>
+          <span><i style="background:#A7C7B7"></i>향 선호 프로파일</span>
+        </div>
+      </div>
+    </div>
+    <ol class="flow">
+      <li><span class="num">01</span><h4>신호를 모읍니다</h4><p>동의한 참여자에게서 여러 종류의 신호를 함께 기록합니다.</p></li>
+      <li><span class="num">02</span><h4>참고 지표로 읽습니다</h4><p>점수나 판정이 아니라, 지금 상태를 설명하는 참고 자료로 다룹니다.</p></li>
+      <li><span class="num">03</span><h4>향으로 잇습니다</h4><p>향 계열과 노트에 연결해 개인의 향 선호 프로파일을 만듭니다.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- 걸어온 길 -->
+<section id="path">
+  <div class="wrap path-grid">
+    <p class="en" style="color:var(--celadon-deep)">Milestones · 걸어온 길</p>
+    <div>
+      <ol class="tl">
+        <li><time datetime="2025-12">2025. 12</time><div>㈜메디센츠 설립<small>경기도 구리시</small></div></li>
+        <li><time datetime="2026">2026</time><div>기업부설 연구개발전담부서 인정</div></li>
+        <li><time datetime="2026">2026</time><div>중소기업 개발·생산·판로 맞춤형 지원 선정<small>경기도경제과학진흥원 — 시제품, 홈페이지, 카탈로그</small></div></li>
+        <li><time datetime="2026">2026</time><div>KOTRA 수출바우처 선정</div></li>
+      </ol>
+      <div class="reg" aria-label="등록·확인 사항">
+        <span>화장품제조업 등록</span><span>SHIFTI 상표 등록</span><span>여성기업 확인</span><span>중소기업 확인</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 협업·문의 -->
+<section class="work" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="en">Work with us · 함께 일하기</p>
+      <h2>향이 필요한 자리에 대해 이야기 나누고 싶습니다.</h2>
+    </div>
+    <ul class="work-list">
+      <li><h3>향 개발·제조</h3><p>브랜드와 공간에 맞는 향을 함께 기획하고 만듭니다.</p></li>
+      <li><h3>입점·기업 선물</h3><p>편집숍과 호텔, 기업 선물용 구성을 상담합니다.</p></li>
+      <li><h3>수출</h3><p>해외 바이어께는 영문 소개서와 제품 서류를 보내 드립니다.</p></li>
+    </ul>
+    <div class="contact">
+      <div>
+        <p class="big"><small>전화로 문의하기</small><a href="tel:07043654807">070-4365-4807</a></p>
+        <a class="btn" href="http://www.mediscent.co.kr" target="_blank" rel="noopener">홈페이지 열기</a>
+      </div>
+      <dl>
+        <div><dt>회사</dt><dd>주식회사 메디센츠 MEDISCENT Co., Ltd.</dd></div>
+        <div><dt>주소</dt><dd>경기도 구리시 갈매순환로 154, A동 1038호</dd></div>
+        <div><dt>매장</dt><dd>서울 종로구 인사동 쌈지길</dd></div>
+        <div><dt>웹</dt><dd><a href="http://www.mediscent.co.kr" target="_blank" rel="noopener">www.mediscent.co.kr</a></dd></div>
+        <div><dt>카카오톡</dt><dd>채널 「시프트아이」</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="img/shifti-white.png" alt="SHIFTI">
+      <div>주식회사 메디센츠 · 경기도 구리시 갈매순환로 154, A동 1038호 · 070-4365-4807</div>
+    </div>
+    <div>© 2026 MEDISCENT Co., Ltd.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* 상단 메뉴 바탕 */
+  var nav = document.getElementById('nav');
+  function navState(){ nav.classList.toggle('solid', scrollY > innerHeight * 0.7); }
+  addEventListener('scroll', navState, {passive:true}); navState();
+
+  /* 선 만들기: 여러 사인파를 더한 한 줄 */
+  function line(w, mid, amp, t, seed, n){
+    var d = '', step = w / n;
+    for (var i = 0; i <= n; i++){
+      var x = i * step, u = x / w;
+      var y = mid + amp * (
+        Math.sin(u * 9 + t * 1.1 + seed) * 0.5 +
+        Math.sin(u * 23 + t * 1.9 + seed * 2.3) * 0.3 +
+        Math.sin(u * 51 + t * 3.1 + seed * 4.1) * 0.2
+      );
+      d += (i ? ' L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+    }
+    return d;
+  }
+  function visible(el, cb){
+    var on = false;
+    new IntersectionObserver(function(e){ on = e[0].isIntersecting; if (on) cb(); }).observe(el);
+    return function(){ return on; };
+  }
+
+  /* 히어로: 거친 선이 차분해진다 (한 번) → 이후 느린 숨 */
+  var wp = document.getElementById('wavePath'), t0 = null;
+  function wave(ts){
+    if (t0 === null) t0 = ts;
+    var s = (ts - t0) / 1000;
+    var k = Math.min(1, s / 3.4), e = 1 - Math.pow(1 - k, 4);
+    var amp = 52 - 44 * e + Math.sin(s * 0.5) * 1.5;
+    wp.setAttribute('d', line(1200, 70, amp, s * (1.5 - 1.1 * e), 0, 180));
+    if (waveOn()) requestAnimationFrame(wave);
+  }
+  var waveOn = visible(document.getElementById('wave'), function(){ if (!reduce) requestAnimationFrame(wave); });
+  if (reduce) wp.setAttribute('d', line(1200, 70, 8, 0, 0, 180));
+
+  /* 철학: 단계에 따라 사진·칩·진행선 */
+  var steps = [].slice.call(document.querySelectorAll('.step'));
+  var imgs = document.querySelectorAll('#stage img');
+  var chip = document.getElementById('chip'), bar = document.getElementById('bar');
+  var names = ['Calm', 'Introspection', 'Balance'];
+  var so = new IntersectionObserver(function(es){
+    es.forEach(function(en){
+      if (!en.isIntersecting) return;
+      var i = steps.indexOf(en.target);
+      steps.forEach(function(s, j){ s.classList.toggle('on', j === i); });
+      imgs.forEach(function(m, j){ m.classList.toggle('on', j === i); });
+      chip.textContent = names[i];
+      bar.style.transform = 'scaleY(' + ((i + 1) / 3) + ')';
+    });
+  }, {rootMargin: '-45% 0px -45% 0px'});
+  steps.forEach(function(s){ so.observe(s); });
+
+  /* 컬렉션: 향을 고르면 사진이 바뀐다 */
+  var frame = document.getElementById('pvFrame'), cap = document.getElementById('pvCap');
+  var picks = [].slice.call(document.querySelectorAll('.scent[data-img]'));
+  function pick(b){
+    picks.forEach(function(p){ p.setAttribute('aria-pressed', p === b ? 'true' : 'false'); });
+    var im = frame.querySelector('img[src="' + b.dataset.img + '"]');
+    if (!im){ im = new Image(); im.src = b.dataset.img; im.alt = 'SHIFTI ' + b.querySelector('b').textContent + ' 50ml 향수와 상자'; frame.appendChild(im); }
+    requestAnimationFrame(function(){
+      [].forEach.call(frame.querySelectorAll('img'), function(x){ x.classList.toggle('on', x === im); });
+    });
+    cap.textContent = b.dataset.cap;
+  }
+  picks.forEach(function(b){
+    b.addEventListener('click', function(){ pick(b); });
+    b.addEventListener('focus', function(){ pick(b); });
+    if (matchMedia('(hover:hover) and (pointer:fine)').matches) b.addEventListener('mouseenter', function(){ pick(b); });
+  });
+
+  /* LAB: 스크롤에 따라 네 신호가 하나의 선으로 모인다 */
+  var sig = document.getElementById('sig');
+  var ps = [0,1,2,3].map(function(i){ return document.getElementById('s' + i); });
+  var sm = document.getElementById('sm');
+  function drawSig(ts){
+    var r = sig.getBoundingClientRect();
+    var p = Math.max(0, Math.min(1, (innerHeight * 0.95 - r.top) / (innerHeight * 0.75)));
+    p = 1 - Math.pow(1 - p, 3);
+    var t = reduce ? 0 : ts / 1000;
+    ps.forEach(function(el, i){
+      var mid = 150 + (i - 1.5) * 62 * (1 - p);
+      el.setAttribute('d', line(600, mid, 22 * (1 - p) + 2, t * (0.9 + i * 0.25), i * 1.7, 90));
+      el.style.opacity = (i === 3 ? 0.7 : 1) * (1 - p * 0.85);
+    });
+    sm.setAttribute('d', line(600, 150, 5, t * 0.4, 9, 90));
+    sm.style.opacity = p;
+    if (sigOn() && !reduce) requestAnimationFrame(drawSig);
+  }
+  var sigOn = visible(sig, function(){ requestAnimationFrame(drawSig); });
+  if (reduce) addEventListener('scroll', function(){ if (sigOn()) drawSig(0); }, {passive:true});
+})();
+</script>
+</body>
+</html>
